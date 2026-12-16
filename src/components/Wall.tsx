@@ -169,7 +169,7 @@ export function Wall() {
                 </button>
               </div>
             ) : (
-              <form ref={form} noValidate onSubmit={onSubmit} className="grid gap-6">
+              <form method="post" ref={form} noValidate onSubmit={onSubmit} className="grid gap-6">
                 <h3 className="font-display text-3xl sm:text-4xl">{chosen.name} helfen</h3>
                 <fieldset>
                   <legend className="font-semibold">Wie möchtest du helfen?</legend>
